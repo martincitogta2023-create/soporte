@@ -1,67 +1,99 @@
 {
   "variants": {
-    "facing=north,head=false,right=false": {
-      "model": "soporte:block/cama_pie_izq",
+    "facing=north,part=0,right=false": {
+      "model": "soporte:block/cama_0_izq",
       "y": 0
     },
-    "facing=north,head=false,right=true": {
-      "model": "soporte:block/cama_pie_der",
+    "facing=north,part=0,right=true": {
+      "model": "soporte:block/cama_0_der",
       "y": 0
     },
-    "facing=north,head=true,right=false": {
-      "model": "soporte:block/cama_cabeza_izq",
+    "facing=north,part=1,right=false": {
+      "model": "soporte:block/cama_1_izq",
       "y": 0
     },
-    "facing=north,head=true,right=true": {
-      "model": "soporte:block/cama_cabeza_der",
+    "facing=north,part=1,right=true": {
+      "model": "soporte:block/cama_1_der",
       "y": 0
     },
-    "facing=east,head=false,right=false": {
-      "model": "soporte:block/cama_pie_izq",
+    "facing=north,part=2,right=false": {
+      "model": "soporte:block/cama_2_izq",
+      "y": 0
+    },
+    "facing=north,part=2,right=true": {
+      "model": "soporte:block/cama_2_der",
+      "y": 0
+    },
+    "facing=east,part=0,right=false": {
+      "model": "soporte:block/cama_0_izq",
       "y": 90
     },
-    "facing=east,head=false,right=true": {
-      "model": "soporte:block/cama_pie_der",
+    "facing=east,part=0,right=true": {
+      "model": "soporte:block/cama_0_der",
       "y": 90
     },
-    "facing=east,head=true,right=false": {
-      "model": "soporte:block/cama_cabeza_izq",
+    "facing=east,part=1,right=false": {
+      "model": "soporte:block/cama_1_izq",
       "y": 90
     },
-    "facing=east,head=true,right=true": {
-      "model": "soporte:block/cama_cabeza_der",
+    "facing=east,part=1,right=true": {
+      "model": "soporte:block/cama_1_der",
       "y": 90
     },
-    "facing=south,head=false,right=false": {
-      "model": "soporte:block/cama_pie_izq",
+    "facing=east,part=2,right=false": {
+      "model": "soporte:block/cama_2_izq",
+      "y": 90
+    },
+    "facing=east,part=2,right=true": {
+      "model": "soporte:block/cama_2_der",
+      "y": 90
+    },
+    "facing=south,part=0,right=false": {
+      "model": "soporte:block/cama_0_izq",
       "y": 180
     },
-    "facing=south,head=false,right=true": {
-      "model": "soporte:block/cama_pie_der",
+    "facing=south,part=0,right=true": {
+      "model": "soporte:block/cama_0_der",
       "y": 180
     },
-    "facing=south,head=true,right=false": {
-      "model": "soporte:block/cama_cabeza_izq",
+    "facing=south,part=1,right=false": {
+      "model": "soporte:block/cama_1_izq",
       "y": 180
     },
-    "facing=south,head=true,right=true": {
-      "model": "soporte:block/cama_cabeza_der",
+    "facing=south,part=1,right=true": {
+      "model": "soporte:block/cama_1_der",
       "y": 180
     },
-    "facing=west,head=false,right=false": {
-      "model": "soporte:block/cama_pie_izq",
+    "facing=south,part=2,right=false": {
+      "model": "soporte:block/cama_2_izq",
+      "y": 180
+    },
+    "facing=south,part=2,right=true": {
+      "model": "soporte:block/cama_2_der",
+      "y": 180
+    },
+    "facing=west,part=0,right=false": {
+      "model": "soporte:block/cama_0_izq",
       "y": 270
     },
-    "facing=west,head=false,right=true": {
-      "model": "soporte:block/cama_pie_der",
+    "facing=west,part=0,right=true": {
+      "model": "soporte:block/cama_0_der",
       "y": 270
     },
-    "facing=west,head=true,right=false": {
-      "model": "soporte:block/cama_cabeza_izq",
+    "facing=west,part=1,right=false": {
+      "model": "soporte:block/cama_1_izq",
       "y": 270
     },
-    "facing=west,head=true,right=true": {
-      "model": "soporte:block/cama_cabeza_der",
+    "facing=west,part=1,right=true": {
+      "model": "soporte:block/cama_1_der",
+      "y": 270
+    },
+    "facing=west,part=2,right=false": {
+      "model": "soporte:block/cama_2_izq",
+      "y": 270
+    },
+    "facing=west,part=2,right=true": {
+      "model": "soporte:block/cama_2_der",
       "y": 270
     }
   }
