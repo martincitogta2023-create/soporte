@@ -1,35 +1,67 @@
 {
   "variants": {
-    "facing=north,head=false": {
-      "model": "soporte:block/cama_pie",
+    "facing=north,head=false,right=false": {
+      "model": "soporte:block/cama_pie_izq",
       "y": 0
     },
-    "facing=north,head=true": {
-      "model": "soporte:block/cama_cabeza",
+    "facing=north,head=false,right=true": {
+      "model": "soporte:block/cama_pie_der",
       "y": 0
     },
-    "facing=east,head=false": {
-      "model": "soporte:block/cama_pie",
+    "facing=north,head=true,right=false": {
+      "model": "soporte:block/cama_cabeza_izq",
+      "y": 0
+    },
+    "facing=north,head=true,right=true": {
+      "model": "soporte:block/cama_cabeza_der",
+      "y": 0
+    },
+    "facing=east,head=false,right=false": {
+      "model": "soporte:block/cama_pie_izq",
       "y": 90
     },
-    "facing=east,head=true": {
-      "model": "soporte:block/cama_cabeza",
+    "facing=east,head=false,right=true": {
+      "model": "soporte:block/cama_pie_der",
       "y": 90
     },
-    "facing=south,head=false": {
-      "model": "soporte:block/cama_pie",
+    "facing=east,head=true,right=false": {
+      "model": "soporte:block/cama_cabeza_izq",
+      "y": 90
+    },
+    "facing=east,head=true,right=true": {
+      "model": "soporte:block/cama_cabeza_der",
+      "y": 90
+    },
+    "facing=south,head=false,right=false": {
+      "model": "soporte:block/cama_pie_izq",
       "y": 180
     },
-    "facing=south,head=true": {
-      "model": "soporte:block/cama_cabeza",
+    "facing=south,head=false,right=true": {
+      "model": "soporte:block/cama_pie_der",
       "y": 180
     },
-    "facing=west,head=false": {
-      "model": "soporte:block/cama_pie",
+    "facing=south,head=true,right=false": {
+      "model": "soporte:block/cama_cabeza_izq",
+      "y": 180
+    },
+    "facing=south,head=true,right=true": {
+      "model": "soporte:block/cama_cabeza_der",
+      "y": 180
+    },
+    "facing=west,head=false,right=false": {
+      "model": "soporte:block/cama_pie_izq",
       "y": 270
     },
-    "facing=west,head=true": {
-      "model": "soporte:block/cama_cabeza",
+    "facing=west,head=false,right=true": {
+      "model": "soporte:block/cama_pie_der",
+      "y": 270
+    },
+    "facing=west,head=true,right=false": {
+      "model": "soporte:block/cama_cabeza_izq",
+      "y": 270
+    },
+    "facing=west,head=true,right=true": {
+      "model": "soporte:block/cama_cabeza_der",
       "y": 270
     }
   }

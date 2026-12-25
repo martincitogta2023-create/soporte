@@ -55,11 +55,7 @@ public class SoporteBlock extends Block {
 
     @Override
     public VoxelShape getCollisionShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext ctx) {
-        // Se puede pisar arriba; agachado o desde adentro se atraviesa, como el andamio
-        if (state.getValue(TOP) && ctx.isAbove(Shapes.block(), pos, true) && !ctx.isDescending()) {
-            return PISO;
-        }
-        return Shapes.empty();
+        return Shapes.block();
     }
 
     @Override
