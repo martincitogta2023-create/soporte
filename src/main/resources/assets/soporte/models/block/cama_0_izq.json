@@ -7,7 +7,9 @@
     "n": "soporte:block/manta",
     "particle": "soporte:block/metal",
     "h": "soporte:block/cabecera",
-    "a": "soporte:block/almohada"
+    "a": "soporte:block/almohada",
+    "f": "soporte:block/doblez",
+    "b": "soporte:block/borde"
   },
   "elements": [
     {
@@ -147,26 +149,26 @@
       "to": [
         16,
         9,
-        14
+        15
       ],
       "faces": {
         "north": {
-          "texture": "#c"
+          "texture": "#n"
         },
         "south": {
-          "texture": "#c"
+          "texture": "#n"
         },
         "east": {
-          "texture": "#c"
+          "texture": "#n"
         },
         "west": {
-          "texture": "#c"
+          "texture": "#n"
         },
         "up": {
-          "texture": "#c"
+          "texture": "#n"
         },
         "down": {
-          "texture": "#c"
+          "texture": "#n"
         }
       }
     },
@@ -178,27 +180,27 @@
       ],
       "to": [
         16,
-        9.5,
-        14
+        9.75,
+        3
       ],
       "faces": {
         "north": {
-          "texture": "#n"
+          "texture": "#f"
         },
         "south": {
-          "texture": "#n"
+          "texture": "#f"
         },
         "east": {
-          "texture": "#n"
+          "texture": "#f"
         },
         "west": {
-          "texture": "#n"
+          "texture": "#f"
         },
         "up": {
-          "texture": "#n"
+          "texture": "#f"
         },
         "down": {
-          "texture": "#n"
+          "texture": "#f"
         }
       }
     }

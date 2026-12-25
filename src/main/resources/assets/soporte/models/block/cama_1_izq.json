@@ -7,7 +7,9 @@
     "n": "soporte:block/manta",
     "particle": "soporte:block/metal",
     "h": "soporte:block/cabecera",
-    "a": "soporte:block/almohada"
+    "a": "soporte:block/almohada",
+    "f": "soporte:block/doblez",
+    "b": "soporte:block/borde"
   },
   "elements": [
     {
