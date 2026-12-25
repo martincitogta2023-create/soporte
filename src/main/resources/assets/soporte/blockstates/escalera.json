@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "soporte:block/escalera",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "soporte:block/escalera",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "soporte:block/escalera",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "soporte:block/escalera",
+      "y": 270
+    }
+  }
+}

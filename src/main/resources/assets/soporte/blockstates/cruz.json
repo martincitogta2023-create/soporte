@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "soporte:block/cruz",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "soporte:block/cruz",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "soporte:block/cruz",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "soporte:block/cruz",
+      "y": 270
+    }
+  }
+}

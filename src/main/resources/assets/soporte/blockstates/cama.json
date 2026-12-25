@@ -1,0 +1,36 @@
+{
+  "variants": {
+    "facing=north,head=false": {
+      "model": "soporte:block/cama_pie",
+      "y": 0
+    },
+    "facing=north,head=true": {
+      "model": "soporte:block/cama_cabeza",
+      "y": 0
+    },
+    "facing=east,head=false": {
+      "model": "soporte:block/cama_pie",
+      "y": 90
+    },
+    "facing=east,head=true": {
+      "model": "soporte:block/cama_cabeza",
+      "y": 90
+    },
+    "facing=south,head=false": {
+      "model": "soporte:block/cama_pie",
+      "y": 180
+    },
+    "facing=south,head=true": {
+      "model": "soporte:block/cama_cabeza",
+      "y": 180
+    },
+    "facing=west,head=false": {
+      "model": "soporte:block/cama_pie",
+      "y": 270
+    },
+    "facing=west,head=true": {
+      "model": "soporte:block/cama_cabeza",
+      "y": 270
+    }
+  }
+}

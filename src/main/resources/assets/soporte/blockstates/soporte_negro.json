@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "top=true": {
+      "model": "soporte:block/soporte_top"
+    },
+    "top=false": {
+      "model": "soporte:block/soporte_medio"
+    }
+  }
+}
