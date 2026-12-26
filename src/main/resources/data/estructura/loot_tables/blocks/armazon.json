@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "estructura:armazon"
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:block_state_property",
+          "block": "estructura:armazon",
+          "properties": {
+            "right": "false",
+            "upper": "false"
+          }
+        }
+      ]
+    }
+  ]
+}

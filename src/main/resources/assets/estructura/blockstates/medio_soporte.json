@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "estructura:block/medio_abajo"
+    },
+    "type=top": {
+      "model": "estructura:block/medio_arriba"
+    },
+    "type=double": {
+      "model": "estructura:block/medio_doble"
+    }
+  }
+}

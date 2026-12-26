@@ -2,6 +2,6 @@ modLoader="javafml"
 loaderVersion="[47,)"
 license="All Rights Reserved"
 [[mods]]
-modId="soporte"
+modId="estructura"
 version="1.0.0"
-displayName="Soporte Literas"
+displayName="Estructura de Camas"
