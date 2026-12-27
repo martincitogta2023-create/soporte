@@ -74,6 +74,8 @@ public class CamaBlock extends HorizontalDirectionalBlock {
     @Override
     public InteractionResult use(BlockState s, Level level, BlockPos pos, Player player,
                                  InteractionHand hand, BlockHitResult hit) {
+        // Con un bloque en la mano se construye encima en vez de dormir
+        if (player.getItemInHand(hand).getItem() instanceof net.minecraft.world.item.BlockItem) return InteractionResult.PASS;
         if (level.isClientSide) return InteractionResult.SUCCESS;
         if (!BedBlock.canSetSpawn(level)) return InteractionResult.FAIL;
         BlockPos cabeza = pos.relative(s.getValue(FACING), 2 - s.getValue(PART));

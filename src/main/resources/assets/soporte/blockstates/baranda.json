@@ -1,0 +1,68 @@
+{
+  "variants": {
+    "facing=north,right=false,up=false": {
+      "model": "soporte:block/baranda_abajo_izq",
+      "y": 0
+    },
+    "facing=north,right=false,up=true": {
+      "model": "soporte:block/baranda_arriba_izq",
+      "y": 0
+    },
+    "facing=north,right=true,up=false": {
+      "model": "soporte:block/baranda_abajo_der",
+      "y": 0
+    },
+    "facing=north,right=true,up=true": {
+      "model": "soporte:block/baranda_arriba_der",
+      "y": 0
+    },
+    "facing=east,right=false,up=false": {
+      "model": "soporte:block/baranda_abajo_izq",
+      "y": 90
+    },
+    "facing=east,right=false,up=true": {
+      "model": "soporte:block/baranda_arriba_izq",
+      "y": 90
+    },
+    "facing=east,right=true,up=false": {
+      "model": "soporte:block/baranda_abajo_der",
+      "y": 90
+    },
+    "facing=east,right=true,up=true": {
+      "model": "soporte:block/baranda_arriba_der",
+      "y": 90
+    },
+    "facing=south,right=false,up=false": {
+      "model": "soporte:block/baranda_abajo_izq",
+      "y": 180
+    },
+    "facing=south,right=false,up=true": {
+      "model": "soporte:block/baranda_arriba_izq",
+      "y": 180
+    },
+    "facing=south,right=true,up=false": {
+      "model": "soporte:block/baranda_abajo_der",
+      "y": 180
+    },
+    "facing=south,right=true,up=true": {
+      "model": "soporte:block/baranda_arriba_der",
+      "y": 180
+    },
+    "facing=west,right=false,up=false": {
+      "model": "soporte:block/baranda_abajo_izq",
+      "y": 270
+    },
+    "facing=west,right=false,up=true": {
+      "model": "soporte:block/baranda_arriba_izq",
+      "y": 270
+    },
+    "facing=west,right=true,up=false": {
+      "model": "soporte:block/baranda_abajo_der",
+      "y": 270
+    },
+    "facing=west,right=true,up=true": {
+      "model": "soporte:block/baranda_arriba_der",
+      "y": 270
+    }
+  }
+}
