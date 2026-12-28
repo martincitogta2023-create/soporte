@@ -10,7 +10,9 @@
     "a": "soporte:block/almohada",
     "f": "soporte:block/doblez",
     "b": "soporte:block/borde",
-    "s": "soporte:block/sombra"
+    "s": "soporte:block/sombra",
+    "w": "soporte:block/sabana",
+    "t": "soporte:block/almohada_top"
   },
   "elements": [
     {
@@ -198,7 +200,13 @@
           "texture": "#c"
         },
         "up": {
-          "texture": "#c"
+          "texture": "#w",
+          "uv": [
+            8,
+            0,
+            16,
+            9.6
+          ]
         },
         "down": {
           "texture": "#c"
@@ -294,7 +302,13 @@
           "texture": "#a"
         },
         "up": {
-          "texture": "#a"
+          "texture": "#t",
+          "uv": [
+            8,
+            0,
+            16,
+            16
+          ]
         },
         "down": {
           "texture": "#a"

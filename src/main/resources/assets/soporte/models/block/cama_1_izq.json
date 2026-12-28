@@ -10,7 +10,9 @@
     "a": "soporte:block/almohada",
     "f": "soporte:block/doblez",
     "b": "soporte:block/borde",
-    "s": "soporte:block/sombra"
+    "s": "soporte:block/sombra",
+    "w": "soporte:block/sabana",
+    "t": "soporte:block/almohada_top"
   },
   "elements": [
     {
@@ -102,7 +104,13 @@
           "texture": "#c"
         },
         "up": {
-          "texture": "#c"
+          "texture": "#w",
+          "uv": [
+            0,
+            9.6,
+            8,
+            16
+          ]
         },
         "down": {
           "texture": "#c"

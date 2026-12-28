@@ -1,0 +1,100 @@
+{
+  "variants": {
+    "facing=north,right=false,level=0": {
+      "model": "soporte:block/armazon_00",
+      "y": 0
+    },
+    "facing=north,right=false,level=1": {
+      "model": "soporte:block/armazon_10",
+      "y": 0
+    },
+    "facing=north,right=false,level=2": {
+      "model": "soporte:block/armazon_10",
+      "y": 0
+    },
+    "facing=north,right=true,level=0": {
+      "model": "soporte:block/armazon_01",
+      "y": 0
+    },
+    "facing=north,right=true,level=1": {
+      "model": "soporte:block/armazon_11",
+      "y": 0
+    },
+    "facing=north,right=true,level=2": {
+      "model": "soporte:block/armazon_11",
+      "y": 0
+    },
+    "facing=east,right=false,level=0": {
+      "model": "soporte:block/armazon_00",
+      "y": 90
+    },
+    "facing=east,right=false,level=1": {
+      "model": "soporte:block/armazon_10",
+      "y": 90
+    },
+    "facing=east,right=false,level=2": {
+      "model": "soporte:block/armazon_10",
+      "y": 90
+    },
+    "facing=east,right=true,level=0": {
+      "model": "soporte:block/armazon_01",
+      "y": 90
+    },
+    "facing=east,right=true,level=1": {
+      "model": "soporte:block/armazon_11",
+      "y": 90
+    },
+    "facing=east,right=true,level=2": {
+      "model": "soporte:block/armazon_11",
+      "y": 90
+    },
+    "facing=south,right=false,level=0": {
+      "model": "soporte:block/armazon_00",
+      "y": 180
+    },
+    "facing=south,right=false,level=1": {
+      "model": "soporte:block/armazon_10",
+      "y": 180
+    },
+    "facing=south,right=false,level=2": {
+      "model": "soporte:block/armazon_10",
+      "y": 180
+    },
+    "facing=south,right=true,level=0": {
+      "model": "soporte:block/armazon_01",
+      "y": 180
+    },
+    "facing=south,right=true,level=1": {
+      "model": "soporte:block/armazon_11",
+      "y": 180
+    },
+    "facing=south,right=true,level=2": {
+      "model": "soporte:block/armazon_11",
+      "y": 180
+    },
+    "facing=west,right=false,level=0": {
+      "model": "soporte:block/armazon_00",
+      "y": 270
+    },
+    "facing=west,right=false,level=1": {
+      "model": "soporte:block/armazon_10",
+      "y": 270
+    },
+    "facing=west,right=false,level=2": {
+      "model": "soporte:block/armazon_10",
+      "y": 270
+    },
+    "facing=west,right=true,level=0": {
+      "model": "soporte:block/armazon_01",
+      "y": 270
+    },
+    "facing=west,right=true,level=1": {
+      "model": "soporte:block/armazon_11",
+      "y": 270
+    },
+    "facing=west,right=true,level=2": {
+      "model": "soporte:block/armazon_11",
+      "y": 270
+    }
+  }
+}

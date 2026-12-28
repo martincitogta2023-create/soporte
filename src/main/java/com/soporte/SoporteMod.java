@@ -26,7 +26,8 @@ public class SoporteMod {
     static {
         registrar("soporte_negro", () -> new SoporteBlock(metal().dynamicShape()));
         registrar("cama", () -> new CamaBlock(metal()));
-        registrar("baranda", () -> new BarandaBlock(metal()));
+        registrar("armazon", () -> new ArmazonBlock(metal(), false));
+        registrar("armazon_alto", () -> new ArmazonBlock(metal(), true));
         registrar("cruz", () -> new PiezaBlock(metal(), false));
         registrar("escalera", () -> new PiezaBlock(metal(), true));
     }
